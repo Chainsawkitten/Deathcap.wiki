@@ -7,7 +7,7 @@ Display `in` in the console.
 Get the mouse cursor's coordinates in an (x,y) vertex.
 
 `void RegisterUpdate()`  
-Register the current entity to receive update events. (The `void Update()` method will be called each frame.)
+Register the current entity to receive update events. (The `void Update(float deltaTime)` method will be called each frame.)
 
 `void SendMessage(Entity@ recipient, int type)`  
 Send a message to `recipient`. (The `void ReceiveMessage(int type)` method will be called.)
