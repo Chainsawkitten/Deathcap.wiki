@@ -4,7 +4,7 @@ The scripting language contains the following global functions:
 Display `in` in the console.
 
 `vec2 GetCursorXY()`  
-Get the mouse cursor's coordinates in an (x,y) vertex.
+Get the mouse cursor's coordinates in an (x,y) vector.
 
 `void RegisterUpdate()`  
 Register the current entity to receive update events. (The `void Update(float deltaTime)` method will be called each frame.)
