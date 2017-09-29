@@ -217,3 +217,6 @@ Add a line to the world.
 
 `void AddCuboid(const vec3& minCoordinates, const vec3& maxCoordinates, const vec3& color, float lineWidth = 1.0f, float duration = 0.0f, bool depthTesting = true)`  
 Add a cuboid to the world.
+
+`void AddPlane(const vec3& centerPosition, const vec3& normal, const vec2& size, const vec3& color, float lineWidth = 1.0f, float duration = 0.0f, bool depthTesting = true)`  
+Add a plane to the world.
