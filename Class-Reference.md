@@ -220,3 +220,6 @@ Add a cuboid to the world.
 
 `void AddPlane(const vec3& centerPosition, const vec3& normal, const vec2& size, const vec3& color, float lineWidth = 1.0f, float duration = 0.0f, bool depthTesting = true)`  
 Add a plane to the world.
+
+`void AddSphere(const vec3& position, float radius, const vec3& color, float lineWidth = 1.0f, float duration = 0.0f, bool depthTesting = true)`  
+Add a sphere to the world.
