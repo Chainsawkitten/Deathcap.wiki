@@ -14,3 +14,12 @@ Send a message to `recipient`. (The `void ReceiveMessage(int type)` method will 
 
 `Hub@ Managers()`  
 Get a hub containing all the subsystems.
+
+`void RegisterTriggerEnter(Component::Physics@ trigger, Component::Physics@ listener, string method)`  
+Set up a listener method with name `method` to call when `listener` begins intersecting the volume defined by `trigger`. The listener method takes the trigger as first parameter and the listener object as second.
+
+`void RegisterTriggerRetain(Component::Physics@ trigger, Component::Physics@ listener, string method)`  
+Set up a listener method with name `method` to call while `listener` is intersecting the volume defined by `trigger`. The listener method takes the trigger as first parameter and the listener object as second.
+
+`void RegisterTriggerLeave(Component::Physics@ trigger, Component::Physics@ listener, string method)`  
+Set up a listener method with name `method` to call when `listener` stops intersecting the volume defined by `trigger`. The listener method takes the trigger as first parameter and the listener object as second.
