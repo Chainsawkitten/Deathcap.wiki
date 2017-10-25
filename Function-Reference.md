@@ -6,6 +6,9 @@ Display `in` in the console.
 `vec2 GetCursorXY()`  
 Get the mouse cursor's coordinates in an (x,y) vector.
 
+`bool Input(input button)`  
+Gets whether the input `button` has been activated. Inputs are defined in the hymn.
+
 `void RegisterUpdate()`  
 Register the current entity to receive update events. (The `void Update(float deltaTime)` method will be called each frame.)
 
