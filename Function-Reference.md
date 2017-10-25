@@ -9,6 +9,9 @@ Get the mouse cursor's coordinates in an (x,y) vector.
 `bool Input(input button)`  
 Gets whether the input `button` has been activated. Inputs are defined in the hymn.
 
+`bool IsVRActive()`  
+Get whether the hymn is being run in VR.
+
 `void RegisterUpdate()`  
 Register the current entity to receive update events. (The `void Update(float deltaTime)` method will be called each frame.)
 
