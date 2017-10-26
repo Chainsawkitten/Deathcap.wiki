@@ -160,10 +160,7 @@ Intensity.
 The source of a 3D positional sound.
 
 ### Properties
-`float pitch`  
-The relative pitch of the sound.
-
-`float gain`  
+`float volume`  
 The volume of the sound.
 
 `bool loop`  
