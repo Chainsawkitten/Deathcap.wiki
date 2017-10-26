@@ -29,3 +29,6 @@ Set up a listener method with name `method` to call while `listener` is intersec
 
 `void RegisterTriggerLeave(Component::Physics@ trigger, Component::Physics@ listener, string method)`  
 Set up a listener method with name `method` to call when `listener` stops intersecting the volume defined by `trigger`. The listener method takes the trigger as first parameter and the listener object as second.
+
+`void RestartScene()`  
+Restarts the scene from the most recently saved state. 
