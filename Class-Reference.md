@@ -55,6 +55,9 @@ Get the entity's listener component, if it has any. Otherwise returns null.
 `Component::PointLight@ GetPointLight()`  
 Get the entity's point light component, if it has any. Otherwise returns null.
 
+`Component::RigidBody@ GetRigidBody()`  
+Get the entity's rigid body component, if it has any. Otherwise returns null.
+
 `Component::SoundSource@ GetSoundSource()`  
 Get the entity's sound source component, if it has any. Otherwise returns null.
 
@@ -112,6 +115,9 @@ How fast the light loses intensity over distance.
 
 `float intensity`  
 Intensity.
+
+## Component::RigidBody
+Allows interacting with other physics components.
 
 ## Component::SoundSource
 The source of a 3D positional sound.
