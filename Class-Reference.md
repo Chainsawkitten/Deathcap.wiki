@@ -71,8 +71,8 @@ Position relative to the parent entity.
 `vec3 scale`  
 Scale.
 
-`vec3 rotation`  
-Rotation (yaw, pitch, roll in degrees).
+`quat rotation`  
+Rotation.
 
 ## Component::DirectionalLight
 A light that is infinitely far away and thus casts parallel rays. Like the sun.
