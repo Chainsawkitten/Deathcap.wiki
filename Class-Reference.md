@@ -34,6 +34,9 @@ Rotate the entity around the X axis.
 `void RotateRoll(float angle)`  
 Rotate the entity around the Z axis.
 
+`void RotateAroundWorldAxis(float angle, const vec3& axis)`  
+Rotate quaternion style.
+
 `Component::DirectionalLight@ AddDirectionalLight()`  
 Adds a directional light component to the entity.
 
