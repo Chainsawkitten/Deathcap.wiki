@@ -43,44 +43,23 @@ Set the orientation in world space.
 `void SetLocalOrientation(quat orientation)`  
 Set the orientation in local space.
 
-`Component::DirectionalLight@ AddDirectionalLight()`  
-Adds a directional light component to the entity.
-
 `Component::DirectionalLight@ GetDirectionalLight()`  
 Get the entity's directional light component, if it has any. Otherwise returns null.
-
-`Component::Lens@ AddLens()`  
-Adds a lens component to the entity.
 
 `Component::Lens@ GetLens()`  
 Get the entity's lens component, if it has any. Otherwise returns null.
 
-`Component::Listener@ AddListener()`  
-Adds a listener component to the entity.
-
 `Component::Listener@ GetListener()`  
 Get the entity's listener component, if it has any. Otherwise returns null.
-
-`Component::Physics@ AddPhysics()`  
-Adds a physics component to the entity.
 
 `Component::Physics@ GetPhysics()`  
 Get the entity's physics component, if it has any. Otherwise returns null.
 
-`Component::PointLight@ AddPointLight()`  
-Adds a point light component to the entity.
-
 `Component::PointLight@ GetPointLight()`  
 Get the entity's point light component, if it has any. Otherwise returns null.
 
-`Component::SoundSource@ AddSoundSource()`  
-Adds a sound source component to the entity.
-
 `Component::SoundSource@ GetSoundSource()`  
 Get the entity's sound source component, if it has any. Otherwise returns null.
-
-`Component::SpotLight@ AddSpotLight()`  
-Adds a spot light component to the entity.
 
 `Component::SpotLight@ GetSpotLight()`  
 Get the entity's spot light component, if it has any. Otherwise returns null.
