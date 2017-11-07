@@ -52,9 +52,6 @@ Get the entity's lens component, if it has any. Otherwise returns null.
 `Component::Listener@ GetListener()`  
 Get the entity's listener component, if it has any. Otherwise returns null.
 
-`Component::Physics@ GetPhysics()`  
-Get the entity's physics component, if it has any. Otherwise returns null.
-
 `Component::PointLight@ GetPointLight()`  
 Get the entity's point light component, if it has any. Otherwise returns null.
 
@@ -102,40 +99,6 @@ Far plane.
 
 ## Component::Listener
 A sound receptor.
-
-## Component::Physics
-Component providing movement.
-
-### Properties
-`vec3 velocity`  
-Velocity (in meter/second).
-
-`float maxVelocity`  
-Max velocity (in meter/second).
-
-`vec3 angularVelocity`  
-Angular velocity (in Hz).
-
-`float maxAngularVelocity`  
-Max angular velocity (in Hz).
-
-`vec3 acceleration`  
-Acceleration (in meter/second^2).
-
-`vec3 angularAcceleration`  
-Angular acceleration (in Hz/second).
-
-`float velocityDragFactor`  
-Friction factor. Describes the percentage of the velocity that is lost each second. 
-
-`float angularDragFactor`  
-Angular drag factor. Describes the percentage of the rotation that is lost each second. 
-
-`float gravityFactor`  
-Gravity factor.
-
-`vec3 momentOfInertia`  
-[Moment of inertia](https://en.wikipedia.org/wiki/List_of_moments_of_inertia). Describes how hard it is to rotate an object.
 
 ## Component::PointLight
 A light emanating from a singular position in space.
