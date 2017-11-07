@@ -37,8 +37,11 @@ Rotate the entity around the Z axis.
 `void RotateAroundWorldAxis(float angle, const vec3& axis)`  
 Rotate quaternion style.
 
-`void SetWorldOrientation(quat orientatioN)`  
+`void SetWorldOrientation(quat orientation)`  
 Set the orientation in world space.
+
+`void SetLocalOrientation(quat orientation)`  
+Set the orientation in local space.
 
 `Component::DirectionalLight@ AddDirectionalLight()`  
 Adds a directional light component to the entity.
