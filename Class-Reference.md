@@ -165,6 +165,9 @@ Singleton class that holds all subsystems.
 `DebugDrawingManager@ debugDrawingManager`  
 The debug drawing manager.
 
+`RenderManager@ renderManager`  
+The render manager.
+
 ## DebugDrawingManager
 Debug drawing facilities.
 
@@ -192,3 +195,42 @@ Add a cylinder to the world.
 
 `void AddCone(float radius, float height, const mat4& matrix, const vec3& color, float lineWidth = 1.0f, float duration = 0.0f, bool depthTesting = true)`  
 Add a cone to the world.
+
+## RenderManager
+Responsible for rendering the game world and all the post-processing effects.
+
+`void SetGamma(float gamma)`  
+Set the gamma correction value.
+
+`float GetGamma()`  
+Get the gamma correction value.
+
+`void SetFogApply(bool apply)`  
+Set whether to apply the fog shader.
+
+`bool GetFogApply()`  
+Get whether to apply the fog shader.
+
+`void SetFogDensity(float density)`  
+Set the density of the fog.
+
+`float GetFogDensity()`  
+Get the density of the fog.
+
+`void SetFogColor(const vec3& color)`  
+Set fog color.
+
+`vec3 GetFogColor()`  
+Get fog color.
+
+`void SetColorFilterApply(bool apply)`  
+Set whether to apply the color filter.
+
+`vec3 GetColorFilterColor()`  
+Get the color blended with the screen.
+
+`void SetDitherApply(bool)`  
+Set whether to use dithering.
+
+`bool GetDitherApply()`  
+Get whether dithering is used.
