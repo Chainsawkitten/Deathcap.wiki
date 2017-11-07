@@ -25,6 +25,15 @@ Get whether this entity is an instantiated scene.
 `Entity@ GetChild(const string& name) const`  
 Get child based on its name. Returns null if no child with that name was found.
 
+`void RotateYaw(float angle)`  
+Rotate the entity around the Y axis.
+
+`void RotatePitch(float angle)`  
+Rotate the entity around the X axis.
+
+`void RotateRoll(float angle)`  
+Rotate the entity around the Z axis.
+
 `Component::DirectionalLight@ AddDirectionalLight()`  
 Adds a directional light component to the entity.
 
