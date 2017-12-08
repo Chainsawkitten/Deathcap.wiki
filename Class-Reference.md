@@ -87,16 +87,16 @@ Rotation.
 Animation controller is used for playing animations.
 
 ### Methods
-`void SetBool(const string& name, bool value)` 
+`void SetBool(const string& name, bool value)`   
 Set bool in animation controller.
 
-`void SetFloat(const string& name, float value)` 
+`void SetFloat(const string& name, float value)`   
 Set float in animation controller.
 
-`bool GetBool(const string& name)` 
+`bool GetBool(const string& name)`   
 Get bool in animation controller.
 
-`float GetFloat(const string& name)` 
+`float GetFloat(const string& name)`   
 Get float in animation controller.
 
 ## Component::DirectionalLight
