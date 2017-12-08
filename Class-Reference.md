@@ -83,6 +83,22 @@ Scale.
 `quat rotation`  
 Rotation.
 
+## Component::AnimationController
+Animation controller is used for playing animations.
+
+### Methods
+`void SetBool(const string& name, bool value)`
+Set bool in animation controller.
+
+`void SetFloat(const string& name, float value)`
+Set float in animation controller.
+
+`bool GetBool(const string& name)`
+Get bool in animation controller.
+
+`float GetFloat(const string& name)`
+Get float in animation controller.
+
 ## Component::DirectionalLight
 A light that is infinitely far away and thus casts parallel rays. Like the sun.
 
