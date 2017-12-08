@@ -25,6 +25,9 @@ Get whether this entity is an instantiated scene.
 `Entity@ GetChild(const string& name) const`  
 Get child based on its name. Returns null if no child with that name was found.
 
+`Entity@ GetChildFromIndex(int index) const`  
+Get child based on its index in child array. Returns null if no child with that name was found.
+
 `void RotateYaw(float angle)`  
 Rotate the entity around the Y axis.
 
