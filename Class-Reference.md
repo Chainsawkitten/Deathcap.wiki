@@ -46,6 +46,9 @@ Set the orientation in world space.
 `void SetLocalOrientation(quat orientation)`  
 Set the orientation in local space.
 
+`Component::AnimationController@ GetAnimationController()`  
+Get the entity's animation controller component, if it has any. Otherwise returns null.
+
 `Component::DirectionalLight@ GetDirectionalLight()`  
 Get the entity's directional light component, if it has any. Otherwise returns null.
 
