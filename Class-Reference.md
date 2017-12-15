@@ -10,6 +10,12 @@ Kill the entity and its children. A killed entity will be removed from the scene
 `bool IsKilled() const`  
 Get whether the entity has been killed.
 
+`void SetEnabled(bool enabled, bool recursive)`  
+Set whether the entity (and its children) should be enabled.
+
+`bool IsEnabled() const`  
+Get whether the entity is enabled.
+
 `Entity@ GetParent() const`  
 Get the entity's parent entity if it has any. Otherwise returns null.
 
