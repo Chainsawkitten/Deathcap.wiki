@@ -34,6 +34,9 @@ Get child based on its name. Returns null if no child with that name was found.
 `Entity@ GetChildFromIndex(int index) const`  
 Get child based on its index in child array. Returns null if no child with that name was found.
 
+`uint GetNumChildren() const`  
+Get the number of children the entity has.
+
 `void RotateYaw(float angle)`  
 Rotate the entity around the Y axis.
 
