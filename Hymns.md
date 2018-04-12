@@ -1,4 +1,4 @@
-Projects in Hymn to Beauty are called *Hymns*.
+Projects in the Deathcap engine are called *Hymns*, as the engine is a fork of [Hymn to Beauty](https://github.com/Chainsawkitten/HymnToBeauty).
 
 ## Creating a new hymn
 To create a new hymn, select File->New Hymn from the main menu or press Ctrl+N on your keyboard. Enter the name of the hymn and press Create. A new, empty scene will be created.
