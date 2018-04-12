@@ -1,5 +1,5 @@
-Welcome to the LargeGameProjectEngine wiki!
+Welcome to the Deathcap wiki!
 
-Hymn to Beauty is a 3D game engine written in C++.
+Deathcap is a VR horror game written in C++. This wiki details the game engine.
 
 Please choose your topic from the sidebar on the right.
